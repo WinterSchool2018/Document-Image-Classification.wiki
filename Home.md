@@ -1,4 +1,4 @@
-Welcome to the Document-Image-Classification wiki!
+# Welcome to the Document-Image-Classification wiki!
 
 ## Статьи:
 
